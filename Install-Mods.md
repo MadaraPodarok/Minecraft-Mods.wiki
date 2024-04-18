@@ -2,7 +2,7 @@
 # Minecraft-1.19.2
 Minecraft mods.
 
-### Клиентские Моды для Minecraft-1.19.2
+### Моды для Minecraft-1.19.2
 
 1. Установите rulauncher. https://rulauncher.com/
 
