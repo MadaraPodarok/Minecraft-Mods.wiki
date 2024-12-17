@@ -8,4 +8,6 @@ liteloader.jar
 
 fancymenu
 
+MMCE-ComponentModelHider-1.0.ja
+
 # Моды только для сервера
